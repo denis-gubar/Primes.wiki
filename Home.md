@@ -8,7 +8,7 @@
 [Boost.Asio](http://www.boost.org/doc/libs/1_64_0/doc/html/boost_asio.html), [Boost.PropertyTree](http://www.boost.org/doc/libs/1_64_0/doc/html/property_tree.html), [GoogleTest](https://github.com/google/googletest)
 
 ### Features and ideas implemented as prototype:
-* Basic XML parsing. **Boost.PropertyTree** is perfect solution for loading small XML files. You will get very short solution.
+* Basic XML parsing. **Boost.PropertyTree** is perfect solution for loading small XML files. You will get very short solution. Check `InpuFileData` struct implementation
 * Prime number generator using efficient sieve approach
 * Sieve has multithreaded version where task data (memory) is split on nonintersecting pages. According to C++ 11 'Data Race  Avoidance' no synchronizations are needed
 * `Sieve` implemented as a singleton where prime numbers are cached
